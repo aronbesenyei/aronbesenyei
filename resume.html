@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Résumé · Áron Besenyei</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Syne:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .resume-page { padding: 100px 0 120px; }
+    .resume-header {
+      margin-bottom: 64px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .resume-name {
+      font-family: var(--font-display);
+      font-size: clamp(36px, 5vw, 56px);
+      font-weight: 400;
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+    .resume-name em { font-style: italic; color: var(--ink2); }
+    .resume-contact {
+      font-size: 13px;
+      color: var(--ink2);
+      line-height: 1.9;
+      text-align: right;
+    }
+    .resume-contact a { color: var(--accent); border-bottom: 1px solid rgba(201,169,110,0.3); }
+    .resume-grid {
+      display: grid;
+      grid-template-columns: 1fr 300px;
+      gap: 80px;
+      align-items: start;
+    }
+    .resume-section { margin-bottom: 52px; }
+    .resume-section:last-child { margin-bottom: 0; }
+    .resume-section-title {
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ink3);
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .resume-exp-item { margin-bottom: 28px; }
+    .resume-exp-item:last-child { margin-bottom: 0; }
+    .resume-exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+      margin-bottom: 4px;
+      flex-wrap: wrap;
+    }
+    .resume-exp-role {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+    .resume-exp-company { color: var(--accent); }
+    .resume-exp-dates {
+      font-size: 11px;
+      color: var(--ink3);
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+    }
+    .resume-exp-body {
+      font-size: 14px;
+      color: var(--ink2);
+      line-height: 1.75;
+      font-weight: 300;
+    }
+
+    /* skills / tools — outlined pill/tag components */
+    .tag-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink2);
+      background: transparent;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 6px 14px;
+      line-height: 1.3;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .tag:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* LEGEND (review) */
+    .orig-note { font-size: 9px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink3); margin-bottom: 4px; }
+    .sug { background: var(--sug-bg); border-left: 2px solid var(--sug-border); border-radius: 0 3px 3px 0; padding: 12px 16px; margin-top: 10px; }
+    .sug::before { content: '✦ suggested revision'; display: block; font-size: 8.5px; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--sug-label); margin-bottom: 7px; }
+    .sug p { font-size: 14px; color: var(--sug-text); line-height: 1.7; }
+
+    @media (max-width: 760px) {
+      .resume-grid { grid-template-columns: 1fr; gap: 48px; }
+      .resume-header { flex-direction: column; align-items: flex-start; }
+      .resume-contact { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- LEGEND -->
+<div class="legend">
+  <div class="legend-row"><div class="ld ld-orig"></div>original</div>
+  <div class="legend-row"><div class="ld ld-sug"></div>suggested</div>
+</div>
+
+<nav>
+  <a href="index.html" class="nav-logo">Áron Besenyei</a>
+  <ul class="nav-links">
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="human.html">Human being</a></li>
+    <li><a href="resume.html" class="nav-active">Resumé</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="resume-page">
+  <div class="wrap">
+
+    <div class="resume-header">
+      <div>
+        <h1 class="resume-name">Áron<br><em>Besenyei</em></h1>
+        <div class="orig-note" style="margin-top:12px;">Original headline</div>
+        <div style="font-size:16px;color:var(--ink2);font-weight:300;margin-bottom:8px;">UX Designer</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;max-width:480px;">
+          <div style="background:var(--sug-bg);border:1px solid var(--sug-border);border-radius:3px;padding:8px 12px;">
+            <div style="font-size:8px;font-weight:600;letter-spacing:0.14em;color:var(--sug-label);margin-bottom:4px;text-transform:uppercase;">✦ Option A</div>
+            <div style="font-size:13px;color:var(--sug-text);font-weight:500;">Senior UX/UI Designer · Product &amp; Service Design</div>
+          </div>
+          <div style="background:var(--sug-bg);border:1px solid var(--sug-border);border-radius:3px;padding:8px 12px;">
+            <div style="font-size:8px;font-weight:600;letter-spacing:0.14em;color:var(--sug-label);margin-bottom:4px;text-transform:uppercase;">✦ Option B</div>
+            <div style="font-size:13px;color:var(--sug-text);font-weight:500;">Senior UX Designer · Enterprise Products &amp; Design Advocacy</div>
+          </div>
+        </div>
+      </div>
+      <div class="resume-contact">
+        +36 30 549 5598<br>
+        <a href="mailto:aronbesenyei@gmail.com">aronbesenyei@gmail.com</a><br>
+        <a href="https://linkedin.com/in/aronbesenyei" target="_blank">linkedin.com/aronbesenyei</a>
+      </div>
+    </div>
+
+    <!-- Summary — suggested addition -->
+    <div style="margin-bottom:52px;padding-bottom:40px;border-bottom:1px solid var(--border);">
+      <div style="font-size:9.5px;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink3);padding-bottom:10px;border-bottom:1px solid var(--border);margin-bottom:20px;">Summary — not in original</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:860px;">
+        <div class="sug" style="margin-top:0;">
+          <div style="font-size:8.5px;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--sug-label);margin-bottom:7px;">✦ Option A — confidence-first</div>
+          <p>Senior UX designer with 6+ years bridging strategy and execution across enterprise digital products. Currently leading design practice at Magyar Telekom's Enterprise Unit — shaping interfaces, raising design maturity, and mentoring the next generation of designers. Equally at home in discovery and delivery.</p>
+        </div>
+        <div class="sug" style="margin-top:0;">
+          <div style="font-size:8.5px;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:var(--sug-label);margin-bottom:7px;">✦ Option B — story-driven</div>
+          <p>I turn complex enterprise problems into clear, usable digital experiences. With a background spanning fintech, telco, and agency work, I bring both the craft and the strategic thinking to move products — and design culture — forward.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="resume-grid">
+
+      <!-- LEFT: Experience + Education -->
+      <div>
+        <div class="resume-section">
+          <div class="resume-section-title">Experience</div>
+
+          <!-- Telekom -->
+          <div class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <span class="resume-exp-role">Senior UX/UI Designer</span>
+                <span style="color:var(--ink3);font-size:14px;"> · </span>
+                <span class="resume-exp-company">Magyar Telekom</span>
+              </div>
+              <div class="resume-exp-dates">Dec 2024 – Present</div>
+            </div>
+            <div class="orig-note">original</div>
+            <div class="resume-exp-body">As the sole contributor with this skill-set in the whole Enterprise Unit, my job here consists of three things. Evangelizing and educating the design approach, mentoring junior service designer colleagues and practice it in various projects and setups that has any digital interface, whether it's for customers or for colleagues for internal use, be it a native e2e product development or auditing and improving localized off-the-shelf solutions.</div>
+            <div class="sug"><p>As the sole UX specialist in the Enterprise Unit, I drive the adoption of design thinking and UX methodologies across teams — mentoring junior service designers and leading design across a range of digital touchpoints, from native e2e product development to auditing and improving localized off-the-shelf solutions.</p></div>
+          </div>
+
+          <!-- AIT -->
+          <div class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <span class="resume-exp-role">UX Design Mentor</span>
+                <span style="color:var(--ink3);font-size:14px;"> · </span>
+                <span class="resume-exp-company">AIT</span>
+              </div>
+              <div class="resume-exp-dates">Oct 2022 – Present</div>
+            </div>
+            <div class="orig-note">original</div>
+            <div class="resume-exp-body">Guiding CS undergraduates from the U.S. through the UX Design course both in-person and online, helping them understand the concepts and methods introduced and giving them feedback on their assignments.</div>
+            <div class="sug"><p>Mentoring U.S. CS undergraduates through a UX Design curriculum — both in-person and online — helping students bridge theory and practice through structured feedback and hands-on guidance.</p></div>
+          </div>
+
+          <!-- Exalt -->
+          <div class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <span class="resume-exp-role">Product Designer</span>
+                <span style="color:var(--ink3);font-size:14px;"> · </span>
+                <span class="resume-exp-company">Exalt Interactive</span>
+              </div>
+              <div class="resume-exp-dates">Nov 2021 – Dec 2024</div>
+            </div>
+            <div class="orig-note">original</div>
+            <div class="resume-exp-body">Worked on design and research projects, facilitated multiple workshops. Besides other, mobile bank related projects, I was the lead (go-to) designer responsible for improving and optimizing the digital touchpoints of the insurance portfolio (needs assessment &amp; contracting, client portal, agent portal) of one of the leading financial institutions as a contractor.</div>
+            <div class="sug"><p>Led design and research across multiple client projects, including mobile banking. Served as go-to designer for a major financial institution's insurance portfolio — rationalising the end-to-end contracting flow, and redesigning both the client portal and agent portal to reduce friction and improve task completion. Facilitated workshops throughout discovery and delivery.</p></div>
+          </div>
+
+          <!-- ti:me -->
+          <div class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <span class="resume-exp-role">Account Manager / UX Consultant</span>
+                <span style="color:var(--ink3);font-size:14px;"> · </span>
+                <span class="resume-exp-company">ti:me</span>
+              </div>
+              <div class="resume-exp-dates">Jun – Nov 2021</div>
+            </div>
+            <div class="orig-note">original</div>
+            <div class="resume-exp-body">Managed digital and branding projects of key clients, trained juniors, collaborated on other UX and UI related projects.</div>
+            <div class="sug"><p>Managed digital and branding projects for key clients while contributing UX expertise to interface projects. Trained junior team members and helped introduce UX principles to the agency's digital output.</p></div>
+          </div>
+
+          <!-- Sabbatical -->
+          <div class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <span class="resume-exp-role">Career Development Break</span>
+              </div>
+              <div class="resume-exp-dates">Sep 2020 – May 2021</div>
+            </div>
+            <div class="orig-note">original</div>
+            <div class="resume-exp-body">Focused on acquiring a deeper and broader knowledge of design, also picking up basic front-end skills to have a more hands-on understanding of that side of the process.</div>
+            <div class="sug"><p>Dedicated period of structured self-development — deepening UX knowledge and acquiring foundational front-end skills (HTML/CSS) to better collaborate across design and engineering boundaries.</p></div>
+          </div>
+
+          <!-- Ogilvy -->
+          <div class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <span class="resume-exp-role">Account Manager</span>
+                <span style="color:var(--ink3);font-size:14px;"> · </span>
+                <span class="resume-exp-company">Ogilvy / Geometry</span>
+              </div>
+              <div class="resume-exp-dates">Jun 2018 – Sep 2020</div>
+            </div>
+            <div class="orig-note">original</div>
+            <div class="resume-exp-body">Managed offline and online projects of key clients, prepared competitor analysis and social media performance reports. Since UX and UI design was already on my radar actively by this time, got the chance to bring such principles and best practices to the table while working on digital projects (e.g. the website redesign of Graphisoft).</div>
+            <div class="sug"><p>Managed integrated campaigns and digital projects for key clients. Proactively introduced UX principles into digital work — including a website redesign for Graphisoft — laying the groundwork for a deliberate transition into product design.</p></div>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <div class="resume-section-title">Education</div>
+          <div class="resume-exp-item">
+            <div class="resume-exp-header">
+              <div>
+                <span class="resume-exp-role">Economist in Tourism and Catering BA</span>
+                <span style="color:var(--ink3);font-size:14px;"> · </span>
+                <span class="resume-exp-company">BGE</span>
+              </div>
+              <div class="resume-exp-dates">Sep 2011 – Jan 2018</div>
+            </div>
+            <div class="resume-exp-body">Economics, social sciences, business administration and management basics.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Skills, Tools, Certificates -->
+      <div>
+        <div class="resume-section">
+          <div class="resume-section-title">Skills</div>
+          <div class="tag-cloud">
+            <span class="tag">Project management</span>
+            <span class="tag">Wireframing</span>
+            <span class="tag">Prototyping</span>
+            <span class="tag">Information architecture</span>
+            <span class="tag">Interaction design</span>
+            <span class="tag">User interviews</span>
+            <span class="tag">Usability testing</span>
+            <span class="tag">Interface design</span>
+            <span class="tag">UX writing</span>
+            <span class="tag">HTML5/CSS3</span>
+            <span class="tag">Vibe-coding</span>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <div class="resume-section-title">Tools</div>
+          <div class="tag-cloud">
+            <span class="tag">Figma &amp; FigJam</span>
+            <span class="tag">Miro</span>
+            <span class="tag">Lovable</span>
+            <span class="tag">Claude Code</span>
+            <span class="tag">ChatGPT</span>
+            <span class="tag">Visual Studio Code</span>
+            <span class="tag">Optimal Workshop</span>
+            <span class="tag">Maze</span>
+            <span class="tag">Jira &amp; Confluence</span>
+            <span class="tag">Adobe Illustrator &amp; Photoshop</span>
+            <span class="tag">Zeplin</span>
+            <span class="tag">Axure</span>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <div class="resume-section-title">Certificates</div>
+          <ul class="cert-list">
+            <li>Sustainable UX · SUX Network</li>
+            <li>UX Bootcamp · XLabs</li>
+            <li>Behavioural Economics · 42Courses</li>
+            <li>Human–Computer Interaction · IXDF</li>
+            <li>Gestalt Psychology · IXDF</li>
+            <li>UX Management · IXDF</li>
+            <li>Design for AR/VR · IXDF</li>
+            <li>Design for the 21st Century · IXDF</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+  <span>Áron Besenyei · 2026</span>
+  <a href="index.html" style="color:var(--ink3);">← Back to portfolio</a>
+</footer>
+
+</body>
+</html>

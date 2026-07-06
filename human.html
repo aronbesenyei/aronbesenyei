@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Human Being · Áron Besenyei</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Syne:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">Áron Besenyei</a>
+  <ul class="nav-links">
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="human.html" class="nav-active">Human being</a></li>
+    <li><a href="resume.html">Resumé</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="landing" style="border-bottom: 1px solid var(--border);">
+  <div class="landing-inner wrap">
+    <div class="landing-content">
+      <h1 class="landing-greeting">A few words<br><em>about myself.</em></h1>
+      <div class="landing-body">
+        <p class="landing-copy">I was kind of a late bloomer. For a long time I couldn't really figure out what I wanted to do. Rockstar, dentist, architect, psychologist? Ended up being none of those. However I was never lost because I had a few very useful traits: always been good with people, had that inner drive to continuously learn and improve, and knew how to get sh… I mean things done.</p>
+
+          <p class="landing-copy">Been a bartender and bar manager for several years, then jumped to the creative industry as a project manager. In the meantime found UX — and the deeper I dug myself, the more it felt to be a true calling. And it still does. My most important job however is being a father of two beautiful children and providing them the best I can.</p>
+
+          <p class="landing-copy">Besides being with my family I love to listen to and play music. I also try to pay special attention to my health by eating well and working out — although Haribo is my kryptonite but I'm really trying.</p>
+
+          <p class="landing-copy">Oohh and big NFL fan here. Started to play football as well some years back but after 2 years I had to acknowledge that it was not compatible with my life (and/or age).</p>
+
+          <p class="landing-copy" style="margin-bottom:0;">As a designer, besides bringing truly informed decisions to the table I strive to keep responsible, ethical and sustainable design principles and practices in mind, and hopefully one day make them default.</p>
+      </div>
+    </div>
+    <div class="landing-photo-col">
+      <img src="imgs/aron-photo.png" alt="Portrait of Aron with his son">
+      <button type="button" class="mobile-photo-note" onclick="openLightbox(this)">
+        <span>On this screen size I didn't want to burden the layout with my photo.</span>
+        <span>In case you wish to associate a face to the information — <strong>tap here to open the portrait →</strong></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ─────────────────────────────────────────
+     PORTRAIT LIGHTBOX (mobile photo reveal)
+────────────────────────────────────────── -->
+<div class="lightbox-overlay" id="lightbox" onclick="handleLightboxOverlayClick(event)">
+  <div class="lightbox-box">
+    <button class="lightbox-close" onclick="closeLightbox()">Close ✕</button>
+    <img id="lightbox-img" src="" alt="Portrait of Aron with his son">
+  </div>
+</div>
+
+<footer>
+  <span>Áron Besenyei · 2026</span>
+  <a href="resume.html" style="color:var(--ink3);">Full résumé →</a>
+</footer>
+
+<script>
+  function openLightbox(btn) {
+    const sourceImg = btn.parentElement.querySelector('img');
+    const lightboxImg = document.getElementById('lightbox-img');
+    lightboxImg.src = sourceImg.src;
+    lightboxImg.alt = sourceImg.alt;
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function handleLightboxOverlayClick(e) {
+    if (e.target === document.getElementById('lightbox')) closeLightbox();
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+</script>
+
+</body>
+</html>

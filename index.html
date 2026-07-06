@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Áron Besenyei · UX Designer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Syne:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LEGEND (review tool — remove when done) -->
+<div class="legend">
+  <div class="legend-row"><div class="ld ld-orig"></div>original</div>
+  <div class="legend-row"><div class="ld ld-sug"></div>suggested</div>
+</div>
+
+<nav>
+  <a href="index.html" class="nav-logo">Áron Besenyei</a>
+  <ul class="nav-links">
+    <li><a href="index.html#work">Work</a></li>
+    <li><a href="human.html">Human being</a></li>
+    <li><a href="resume.html">Resumé</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section id="landing">
+  <div class="landing-inner wrap">
+    <div class="landing-content">
+      <h1 class="landing-greeting">Oh Hey<br><em>there!</em></h1>
+      <div class="landing-body">
+        <div class="orig-note">original intro</div>
+        <p class="landing-copy">My name is Áron. I'm a Senior UX Designer and this is my portfolio. It's not full of double diamonds and perfectly linear design thinking processes. In my experience projects are rarely going that way, but hey, best keep it exciting! Below I make an attempt to introduce you some of the projects I have worked on and tell you how I approached them under the given circumstances.</p>
+        <div class="sug" style="margin-bottom:36px;">
+          <p>My name is Áron. I'm a Senior UX Designer and this is my portfolio. You won't find perfectly linear double-diamond processes here — because in my experience, projects rarely go that way. What you will find is how I think, how I push for the right approach even when it's not in the brief, and how I try to leave things better than I found them.</p>
+        </div>
+      
+      </div>
+    </div>
+    <div class="landing-photo-col">
+      <img src="main_headshot.webp" alt="portrait of Áron Besenyei">
+      <button type="button" class="mobile-photo-note" onclick="openLightbox(this)">
+        <span>On this screen size I didn't want to burden the layout with my photo.</span>
+        <span>In case you wish to associate a face to the information — <strong>tap here to open the portrait →</strong></span>
+      </button>
+    </div>
+    <div class="situation-strip">
+      <div class="situation-text">
+        <div class="orig-note">original</div>
+        <h2 class="humanbeing_heading">
+          A few words about myself
+          as a human being.
+          <em>Who happens to be a designer.</em>
+        </h2>
+          <p>I was kind of a late bloomer. For a long time I couldn't really figure out what I wanted to do. Rockstar, dentist, architect, psychologist? Ended up being none of those. However I was never lost because I had a few very useful traits: always been good with people, had that inner drive to continuously learn and improve, and knew how to get sh… I mean things done.</p>
+
+          <p>Been a bartender and bar manager for several years, then jumped to the creative industry as a project manager. In the meantime found UX — and the deeper I dug myself, the more it felt to be a true calling. And it still does.<br>
+          My most important job however is being a father of two beautiful children and providing them the best I can.</p>
+
+          <p>Besides being with my family I love to listen to and play music. I also try to pay special attention to my health by eating well and working out — although Haribo is my kryptonite but I'm really trying.</p>
+
+          <p>Oohh and big NFL fan here. Started to play football as well some years back but after 2 years I had to acknowledge that it was not compatible with my life (and/or age).</p>
+
+          <p>As a designer, besides bringing truly informed decisions to the table I strive to keep responsible, ethical and sustainable design principles and practices in mind, and hopefully one day make them default.</p>
+      </div>
+    </div>
+    
+    <div class="situation-strip">
+      <div class="situation-text">
+        <div class="orig-note">original</div>
+        <p>For more than a year I am contributing with my skillset to the operation of the Enterprise division of Magyar Telekom, which is mainly an IT solution provider. Besides being responsible for the day-to-day design tasks, since I am the only one with this competence I have other opportunities and responsibilities such as evangelizing the design approach, supporting and mentoring some of my colleagues, and also keeping in touch with other design teams in Hungary and the design HUB in Germany as well. Some doer stuff, with a bit of design-ops and design management.</p>
+        <div class="sug">
+          <p class="situation-label">Current situation</p>
+          <p>For one and a half year I've been the sole UX specialist in Magyar Telekom's Enterprise division — an IT solution provider serving business clients. Beyond day-to-day design, I drive the adoption of design thinking across teams, mentor junior service designers, facilitate workshops, and stay connected with design communities in Hungary and the central design HUB in Germany. Equal parts practitioner, design-ops lead, and internal advocate.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="work-header">
+      <h2 class="work-title">Projects</h2>
+      <p class="nda-note">Projects marked "bink" are NDA reconstructions — fictional brand, real design decisions.</p>
+    </div>
+    <div class="project-grid">
+      <a href="case-agent.html" class="project-card">
+        <div>
+          <div class="project-co">bink</div>
+          <h3 class="project-name">Agent Portal Redesign</h3>
+          <div class="project-pills">
+            <span class="project-pill">#research</span>
+            <span class="project-pill">#UX</span>
+            <span class="project-pill">#UI</span>
+          </div>
+        </div>
+        <div class="project-cta">Let's see <span>→</span></div>
+      </a>
+      <a href="case-autto.html" class="project-card">
+        <div>
+          <div class="project-co">AUTTO.IO</div>
+          <h3 class="project-name">Workflow Automation Platform</h3>
+          <div class="project-pills">
+            <span class="project-pill">#research</span>
+            <span class="project-pill">#ux review</span>
+            <span class="project-pill">#ui design</span>
+          </div>
+        </div>
+        <div class="project-cta">Let's see <span>→</span></div>
+      </a>
+      <a href="case-hub.html" class="project-card">
+        <div>
+          <div class="project-co">bink</div>
+          <h3 class="project-name">Business HUB</h3>
+          <div class="project-pills">
+            <span class="project-pill">#research</span>
+            <span class="project-pill">#UX</span>
+          </div>
+        </div>
+        <div class="project-cta">Let's see <span>→</span></div>
+      </a>
+      <a href="case-cashbook.html" class="project-card">
+        <div>
+          <div class="project-co">Cashbook</div>
+          <h3 class="project-name">Mobile App</h3>
+          <div class="project-pills">
+            <span class="project-pill">#research</span>
+            <span class="project-pill">#UX</span>
+            <span class="project-pill">#UI</span>
+          </div>
+        </div>
+        <div class="project-cta">Let's see <span>→</span></div>
+      </a>
+      <a href="case-galileo.html" class="project-card">
+        <div>
+          <div class="project-co">Galileo</div>
+          <h3 class="project-name">Journey Workshop</h3>
+          <div class="project-pills">
+            <span class="project-pill">#research</span>
+            <span class="project-pill">#workshop facilitation</span>
+          </div>
+        </div>
+        <div class="project-cta">Let's see <span>→</span></div>
+      </a>
+      <div class="project-card soon">
+        <div>
+          <div class="project-co">Galileo Global Education</div>
+          <h3 class="project-name">Journey Workshop</h3>
+          <div class="project-pills">
+            <span class="project-pill">#research</span>
+            <span class="project-pill">#workshop facilitation</span>
+          </div>
+        </div>
+        <div style="font-size:10px;color:var(--ink3);letter-spacing:0.1em;font-weight:600;text-transform:uppercase;">Coming soon</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2 class="contact-title">Let's talk about<br><em>something real.</em></h2>
+    <p class="contact-sub">+36 30 549 5598 · aronbesenyei@gmail.com</p>
+    <div class="contact-btns">
+      <a href="mailto:aronbesenyei@gmail.com" class="pill-btn pill-btn-primary">Send an email</a>
+      <a href="https://linkedin.com/in/aronbesenyei" target="_blank" class="pill-btn pill-btn-ghost">LinkedIn →</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span>Áron Besenyei · 2026</span>
+  <span>Review build — original &amp; suggested shown side by side</span>
+</footer>
+
+<!-- ─────────────────────────────────────────
+     HUMAN BEING MODAL
+────────────────────────────────────────── -->
+<div class="modal-overlay" id="human-modal" onclick="handleOverlayClick(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal()">Close ✕</button>
+    <div class="modal-inner">
+ 
+      <div class="modal-content">
+        <div class="modal-eyebrow">Who am I?</div>
+        <h2 class="modal-title">A few words about myself<br>as a <em>human being,</em><br>who happens to be a designer.</h2>
+        <div class="modal-text">
+          <p class="modal-pull">"Kind of a late bloomer. For a long time I couldn't really figure out what I wanted to do. Rockstar, dentist, architect, psychologist. Ended up being none of those."</p>
+          <p>However I was never lost because I had a few very useful traits: always been good with people, had that inner drive to continuously learn and improve, and knew how to get sh… I mean things done.</p>
+          <p>Been a bartender and bar manager for several years, then jumped to the creative industry as a project manager. In the meantime found UX — and the deeper I dug myself, the more it felt to be a true calling. And it still does.</p>
+          <p>My most important job however is being a father of two beautiful children and providing them the best I can.</p>
+          <p>Besides being with my family I love to listen to and play music. I also try to pay special attention to my health by eating well and working out — although Haribo is my kryptonite but I'm really trying.</p>
+          <p>Oohh and big NFL fan here. Started to play football as well some years back but after 2 years I had to acknowledge that it was not compatible with my life (and/or age).</p>
+          <p>As a designer, besides bringing truly informed decisions to the table I strive to keep responsible, ethical and sustainable design principles and practices in mind, and hopefully one day make them default.</p>
+        </div>
+      </div>
+ 
+    </div>
+  </div>
+</div>
+ 
+<!-- ─────────────────────────────────────────
+     PORTRAIT LIGHTBOX (mobile photo reveal)
+────────────────────────────────────────── -->
+<div class="lightbox-overlay" id="lightbox" onclick="handleLightboxOverlayClick(event)">
+  <div class="lightbox-box">
+    <button class="lightbox-close" onclick="closeLightbox()">Close ✕</button>
+    <img id="lightbox-img" src="" alt="Portrait of Áron Besenyei">
+  </div>
+</div>
+
+<script>
+  function openModal() {
+    document.getElementById('human-modal').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('human-modal').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function handleOverlayClick(e) {
+    if (e.target === document.getElementById('human-modal')) closeModal();
+  }
+
+  function openLightbox(btn) {
+    const sourceImg = btn.parentElement.querySelector('img');
+    const lightboxImg = document.getElementById('lightbox-img');
+    lightboxImg.src = sourceImg.src;
+    lightboxImg.alt = sourceImg.alt;
+    document.getElementById('lightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function handleLightboxOverlayClick(e) {
+    if (e.target === document.getElementById('lightbox')) closeLightbox();
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { closeModal(); closeLightbox(); }
+  });
+</script>
+
+</body>
+</html>

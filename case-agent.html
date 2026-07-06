@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Portal Redesign · Áron Besenyei</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Syne:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LEGEND -->
+<div class="legend">
+  <div class="legend-row"><div class="ld ld-orig"></div>original</div>
+  <div class="legend-row"><div class="ld ld-sug"></div>suggested</div>
+</div>
+
+<nav>
+  <a href="index.html" class="nav-logo">Áron Besenyei</a>
+  <ul class="nav-links">
+    <li><a href="index.html#work" class="nav-active">Work</a></li>
+    <li><a href="human.html">Human being</a></li>
+    <li><a href="resume.html">Resumé</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="wrap" style="padding-top:100px;padding-bottom:100px;">
+
+  <a href="index.html#work" class="cs-back">← Back to projects</a>
+
+  <div class="cs-title-area">
+    <div class="cs-co">bink</div>
+    <h1 class="cs-h1">Agent Portal Redesign</h1>
+    <p class="cs-sub">#research · #UX · #UI</p>
+  </div>
+
+  <div class="cs-section">
+    <div class="cs-section-title">The product</div>
+    <div class="orig-note">original</div>
+    <div class="cs-body"><p>A platform primarily for the insurance agents they can use for different administrative tasks. When the project team first reached out to me, I've had my eyes on this platform for a long time already because I've had the chance to briefly use it while researching some products and I felt I was time-traveling.</p></div>
+    <div class="sug"><p>An internal platform for insurance agents handling administrative tasks — policy searches, client management, daily to-dos. By the time I was brought in, I'd already encountered it during earlier research and clocked significant usability debt. The interface felt like it belonged to a different decade.</p></div>
+  </div>
+
+  <div class="cs-visual">
+    <div class="cs-section-title">The problem</div>
+    <div class="cs-section">
+      <div class="orig-note">original</div>
+      <div class="cs-body"><p>While this portal has really useful functionalities, those are scattered all over this site under a bunch of sub-menus. The stakeholders wanted to provide an interface that would better concentrate those core functions and display the agents' tasks more structured and clearly, on a newly born dashboard. The as-is landing spot of the platform is only about news. That just feels like a lot of wasted opportunity.</p></div>
+      <div class="sug"><p>Despite genuinely useful functionality, the portal buried its most critical features across a maze of sub-menus. The existing landing screen — used exclusively for news — wasted the highest-value real estate. Stakeholders wanted a consolidated dashboard. The challenge was doing that without just shifting the clutter around.</p></div>
+    </div>
+    <div class="before-after">
+      <div class="ba-panel">
+        <div class="ba-label before">As-is landing</div>
+        <div class="frame-browser">
+          <div class="frame-browser-bar">
+            <div class="frame-dots"><span></span><span></span><span></span></div>
+            <div class="frame-url">portal.bink.hu/home</div>
+          </div>
+          <img src="imgs/agent-before.png" alt="Agent portal before — news-only landing">
+        </div>
+      </div>
+      <div class="ba-panel">
+        <div class="ba-label after">Stakeholder concept</div>
+        <div class="frame-browser">
+          <div class="frame-browser-bar">
+            <div class="frame-dots"><span></span><span></span><span></span></div>
+            <div class="frame-url">portal.bink.hu/home</div>
+          </div>
+          <img src="imgs/agent-stakeholder-concept.png" alt="Stakeholder initial concept">
+        </div>
+      </div>
+    </div>
+    <p class="img-caption">Left: the as-is landing — a full-screen news block with no agent tools in sight. Right: the stakeholder's initial concept, all circles and no structure.</p>
+  </div>
+
+  <div class="cs-section">
+    <div class="cs-section-title">The approach</div>
+    <div class="orig-note">original</div>
+    <div class="cs-body"><p>Originally there would be no research on this project. However I felt I needed to have a chat with some agents and oh, boy — how happy I was that I did force it. So here is how I went: requested a demo user to get to know how the current system was working, had interviews with 3 agents while also observing how they used the interface, started to design based on the freshly acquired knowledge and insights.</p></div>
+    <div class="sug"><p>Research wasn't scoped into this project. I pushed for it anyway — and it proved to be the decision that changed the outcome. Getting hands on a demo account let me understand the system as a user first. Three follow-up interviews combined with contextual observation revealed which functions agents reached for daily, and which were buried three levels deep despite being critical. That directly shaped what made it onto the dashboard — and what didn't.</p></div>
+  </div>
+
+  <div class="cs-visual">
+    <div class="cs-section-title">The solution</div>
+    <div class="cs-section">
+      <div class="orig-note">original</div>
+      <div class="cs-body"><p>The stakeholders' vision was conceptually a great direction but I felt we'd still miss some opportunities, and during the interview sessions I detected some core functionalities to be used with great frequency and I could see to place them on the new portal without overcrowding.</p></div>
+      <div class="sug"><p>The stakeholder concept was a solid direction — it just needed research to back it up. Using what I'd learned from agents, I rationalised the layout to surface three high-frequency functions (news, client search, and task tracker) without overcrowding. Phase two added a performance view, giving agents visibility into their own numbers alongside the operational tools.</p></div>
+    </div>
+    <div class="frame-browser">
+      <div class="frame-browser-bar">
+        <div class="frame-dots"><span></span><span></span><span></span></div>
+        <div class="frame-url">portal.bink.hu/home — Phase 1</div>
+      </div>
+      <img src="imgs/agent-solution.png" alt="Redesigned agent portal dashboard">
+    </div>
+    <p class="img-caption">Phase 1: news, client search, and task tracker surface in a single dashboard without overcrowding.</p>
+    <div style="margin-top:16px;">
+      <div class="frame-browser">
+        <div class="frame-browser-bar">
+          <div class="frame-dots"><span></span><span></span><span></span></div>
+          <div class="frame-url">portal.bink.hu/home — Phase 2 concept</div>
+        </div>
+        <img src="imgs/agent-future.png" alt="Agent portal phase 2 with performance stats">
+      </div>
+      <p class="img-caption">Phase 2 concept: performance stats added below the operational tools.</p>
+    </div>
+  </div>
+
+  <div style="margin-top:60px;padding-top:40px;border-top:1px solid var(--border);display:flex;gap:12px;flex-wrap:wrap;">
+    <a href="index.html#work" class="pill-btn pill-btn-ghost">← All projects</a>
+    <a href="case-autto.html" class="pill-btn pill-btn-ghost">Next: AUTTO →</a>
+  </div>
+
+</div>
+
+<footer>
+  <span>Áron Besenyei · 2026</span>
+  <a href="index.html" style="color:var(--ink3);">← Back to portfolio</a>
+</footer>
+
+</body>
+</html>
